@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Deepika Saraswat</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">PORTFOLIO</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="contact-page">
+        <section class="page-hero">
+            <div class="container">
+                <span class="page-tag">Get in Touch</span>
+                <h1 class="page-title">Let's Start a<br><span class="gradient-text">Conversation</span></h1>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Contact Info -->
+                    <div class="contact-info">
+                        <div class="contact-card">
+                            <h3>Contact Information</h3>
+                            <p>Fill out the form and I'll get back to you within 24 hours.</p>
+                            
+                            <div class="contact-methods">
+                                <a href="mailto:deepikasaraswat@gmail.com" class="contact-method">
+                                    <div class="method-icon">
+                                        <img src="assets/icons/email.svg" alt="Email">
+                                    </div>
+                                    <div class="method-details">
+                                        <span class="method-label">Email</span>
+                                        <span class="method-value">deepikasaraswat@gmail.com</span>
+                                    </div>
+                                </a>
+
+                                <a href="https://www.linkedin.com/in/deepika-saraswat-251428331" target="_blank" class="contact-method">
+                                    <div class="method-icon">
+                                        <img src="assets/icons/linkedin.svg" alt="LinkedIn">
+                                    </div>
+                                    <div class="method-details">
+                                        <span class="method-label">LinkedIn</span>
+                                        <span class="method-value">deepika-saraswat-251428331</span>
+                                    </div>
+                                </a>
+
+                                <a href="https://github.com/Saraswat-Deepika" target="_blank" class="contact-method">
+                                    <div class="method-icon">
+                                        <img src="assets/icons/github.svg" alt="GitHub">
+                                    </div>
+                                    <div class="method-details">
+                                        <span class="method-label">GitHub</span>
+                                        <span class="method-value">Saraswat-Deepika</span>
+                                    </div>
+                                </a>
+                            </div>
+
+                            <div class="availability">
+                                <span class="availability-indicator"></span>
+                                <span class="availability-text">Available for opportunities</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper">
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" required placeholder="John Doe">
+                                <span class="form-line"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required placeholder="john@example.com">
+                                <span class="form-line"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="" disabled selected>Select a subject</option>
+                                    <option value="project">Project Inquiry</option>
+                                    <option value="collab">Collaboration</option>
+                                    <option value="opportunity">Job Opportunity</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <span class="form-line"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+                                <span class="form-line"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <span>Send Message</span>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                                </svg>
+                            </button>
+                        </form>
+
+                        <!-- Success Message -->
+                        <div class="form-success" id="formSuccess">
+                            <div class="success-icon">✓</div>
+                            <h3>Message Sent!</h3>
+                            <p>Thank you for reaching out. I'll get back to you soon.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location Info -->
+        <section class="location-section">
+            <div class="container">
+                <div class="location-grid">
+                    <div class="location-item">
+                        <h4>Based In</h4>
+                        <p>India<br>Available Worldwide</p>
+                    </div>
+                    <div class="location-item">
+                        <h4>Education</h4>
+                        <p>B.Tech Computer Science<br>Second Year</p>
+                    </div>
+                    <div class="location-item">
+                        <h4>Response Time</h4>
+                        <p>Within 24 Hours<br>Usually faster</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Thanks for visiting</h3>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com/Saraswat-Deepika" target="_blank" class="social-link">
+                        <img src="assets/icons/github.svg" alt="GitHub">
+                    </a>
+                    <a href="https://www.linkedin.com/in/deepika-saraswat-251428331" target="_blank" class="social-link">
+                        <img src="assets/icons/linkedin.svg" alt="LinkedIn">
+                    </a>
+                    <a href="mailto:deepikasaraswat@gmail.com" class="social-link">
+                        <img src="assets/icons/email.svg" alt="Email">
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Deepika Saraswat. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
